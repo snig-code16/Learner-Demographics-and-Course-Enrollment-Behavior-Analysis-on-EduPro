@@ -1,0 +1,7 @@
+Attribute Pair,Chi-Square Statistic,Degrees of Freedom,p-value,Cramers V,Min Expected Count,Statistically Significant (alpha=0.05)
+AgeGroup x CourseCategory,18.013,22,0.7052,0.03001,118.4,No
+AgeGroup x CourseLevel,3.1331,4,0.5358,0.01252,433.65,No
+AgeGroup x CourseType,4.0044,2,0.1350,0.02001,528.4,No
+Gender x CourseCategory,8.774,11,0.6427,0.02962,396.71,No
+Gender x CourseLevel,0.1978,2,0.9058,0.00445,1452.97,No
+Gender x CourseType,0.1425,1,0.7058,0.00377,1770.44,No

@@ -1,0 +1,13 @@
+CourseID,CourseName,CourseCategory,CourseLevel,CourseType,Enrollments,PortfolioSegment,ActionableStrategicIntervention
+CR00021,Data Analysis with Python,Data Science,Intermediate,Free,196,Top Decile Hero Course,"Scale cohort capacity, launch advanced capstone certification, and establish municipal co-op partnerships."
+CR00058,Social Media Strategy,Digital Marketing,Beginner,Free,194,Top Decile Hero Course,"Expand industry mentorship, introduce corporate executive tracks, and bundle with analytics credentials."
+CR00025,Statistical Analysis,Data Science,Beginner,Paid,192,Top Decile Hero Course,"Integrate practical business case studies, offer university transfer credits, and host hackathon projects."
+CR00048,AI Ethics,Artificial Intelligence,Beginner,Free,186,Top Decile Hero Course,"Mandate as prerequisite for civic AI projects, partner with public policy institutes, and publish case studies."
+CR00023,Machine Learning Fundamentals,Data Science,Intermediate,Free,185,Top Decile Hero Course,"Create specialized tracks in deep learning, provide cloud laboratory credits, and link to tech apprenticeships."
+CR00042,Investment Strategies,Finance,Intermediate,Free,183,Top Decile Hero Course,Partner with municipal financial literacy programs and introduce portfolio simulation capstone assessments.
+CR00011,Entrepreneurship 101,Business,Intermediate,Paid,151,Bottom Decile Review Candidate,Embed startup pitch clinics and small-business grant incubators into mid-tier business pathways.
+CR00034,Data Encryption,Cybersecurity,Intermediate,Paid,150,Bottom Decile Review Candidate,"Update syllabus to modern cryptographic standards, reposition title from theoretical to applied cybersecurity."
+CR00002,Java Programming,Programming,Intermediate,Free,149,Bottom Decile Review Candidate,"Modernize curriculum to Java 21 LTS and Spring Boot cloud services, bundle with backend web development tracks."
+CR00056,Google Ads Mastery,Digital Marketing,Advanced,Paid,148,Bottom Decile Review Candidate,"Restructure as multi-platform growth marketing module, add live campaign budget simulations and agency credentials."
+CR00046,AI for Beginners,Artificial Intelligence,Beginner,Paid,140,Bottom Decile Review Candidate,"Refresh curriculum to feature generative AI fundamentals, redesign marketing materials to target secondary youth."
+CR00057,SEO for E-commerce,Digital Marketing,Advanced,Paid,140,Bottom Decile Review Candidate,"Consolidate with digital marketing gateway modules, update keywords to AI-driven search engine optimization."
